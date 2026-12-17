@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pytorch_env/
+venv/
+.env
+output/
